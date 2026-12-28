@@ -1,4 +1,4 @@
-```python
+
 # Day 25 - Monotonic Stack
 
 
@@ -68,4 +68,3 @@ def stockSpan(nums):
 
 
 print(stockSpan([100, 80, 60, 70, 60, 75]))
-```
